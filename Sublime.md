@@ -1,11 +1,11 @@
-Install 2.0.2
+# Install 2.0.2
 Download .tar.bz2 file from office site(http://www.sublimetext.com/)
 $ tar -xvf xxx.tar.bz2
 $ sudo mv Sublime\ Text\ 2 /opt/
 $ sudo ln -s /opt/Sublime\ Text\ 2/sublime_text /usr/bin/sublime
 $ sudo sublime /usr/share/applications/sublime.desktop
 Then enter the following content.
-##############################
+---##############################
 [Desktop Entry]
 Version=2.0.2
 Name=Sublime Text 2
@@ -24,7 +24,7 @@ X-Ayatana-Desktop-Shortcuts=NewWindow
 Name=New Window
 Exec=sublime -n
 TargetEnvironment=Unity
-###############################
+---###############################
 
 install package control
 shutcat Ctrl + `
