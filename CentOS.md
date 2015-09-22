@@ -25,3 +25,13 @@ $ telnet 127.0.0.1 11211
 #Telnet
 ##Install Telnet
 $ sudo yum install -y telnet  
+
+# Rails on RVM
+$ rvm gemset create aaa  
+$ rvm gemset use aaa
+$ gem install rails
+$ rails new aaa -B
+$ cd aaa
+$ rvm --ruby-version 2.2.1@aaa
+编辑Gemfile
+$ bundle install
