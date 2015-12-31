@@ -1,3 +1,7 @@
+# Command Line Tools
+version > 10.10
+$ xcode-select --install
+
 # MySQL
 $ mysql.server start/stop/status
 
