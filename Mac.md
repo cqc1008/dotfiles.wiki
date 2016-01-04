@@ -31,7 +31,18 @@ $ mktmpenv  创建临时运行环境
 $ lsvirtualenv  列出可用的运行环境  
 $ lssitepackages  列出当前环境安装了的包  
 
-## Django
+## Django 1.9.1
+$ mkproject mysite  
+$ cd ../  
+$ rm -rf mysite/  
+$ django-admin.py startproject mysite  
+$ cd mysite/  
+$ pip freeze > requirements.txt  
+$ python manage.py migrate  
+$ python manage.py createsuperuser  
+$ python manage.py runserver  
+
+$ python manage.py startapp blog  
 
 # PHP
 ## QA
