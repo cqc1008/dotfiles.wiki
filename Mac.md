@@ -11,7 +11,7 @@ $ sudo easy_install pip
 ## virtualenv
 $ sudo pip install virtualenv virtualenvwrapper  
 修改~/.bash_profile或其它环境变量相关文件，添加以下语句  
-export WORKON_HOME=$HOME/.virtualenvs
+export WORKON_HOME=$HOME/.virtualenvs  
 export PROJECT_HOME=$HOME/Workspace/Python  
 if [ [ -r /usr/local/bin/virtualenvwrapper.sh ] ]; then  
     source /usr/local/bin/virtualenvwrapper.sh  
