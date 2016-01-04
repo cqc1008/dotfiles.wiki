@@ -17,6 +17,9 @@ if [[ -r /usr/local/bin/virtualenvwrapper.sh ]]; then
 else  
     echo "WARNING: Can't find virtualenvwrapper.sh"  
 fi  
+### QA
+1.OSError: [Errno 1] Operation not permitted: '/tmp/pip-KLbwr2-uninstall  
+$ sudo pip install virtualenvwrapper --upgrade --ignore-installed six  
 
 $ mkvirtualenv testing  创建虚拟环境  
 $ workon testing  在虚拟环境上工作  
